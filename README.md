@@ -14,6 +14,14 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(max-width: 575px), (min-width: 768px) and (max-width: 865px)" srcset="https://raw.githubusercontent.com/qorkq/qorkq/profile-stats/stats-mobile.svg">
+    <source media="(max-width: 1120px)" srcset="https://raw.githubusercontent.com/qorkq/qorkq/profile-stats/stats-medium.svg">
+    <img src="https://raw.githubusercontent.com/qorkq/qorkq/profile-stats/stats.svg" width="100%" alt="Статистика GitHub за последний год — вклады, коммиты, pull requests, активные дни и лучшая серия">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://t.me/qorkq"><img src="./assets/telegram.svg" height="34" alt="Telegram @qorkq"></a>
   &thinsp;
   <a href="https://kuryshov.com/"><img src="./assets/web.svg" height="34" alt="kuryshov.com"></a>
