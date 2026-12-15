@@ -9,7 +9,7 @@
   <picture>
     <source media="(max-width: 575px), (min-width: 768px) and (max-width: 865px)" srcset="./assets/stack-mobile.svg">
     <source media="(max-width: 1120px)" srcset="./assets/stack-medium.svg">
-    <img src="./assets/stack.svg" width="100%" alt="Бэкенд — Rust, Axum, Serde, utoipa. База данных — PostgreSQL и SQLx. Интерфейс — TypeScript, React, TanStack Query. Утилиты — Cargo, rustfmt, rustup, Git и SQLx CLI.">
+    <img src="./assets/stack.svg" width="100%" alt="Языки — Rust, Python, Swift, TypeScript. Информационная безопасность — Burp Suite, Wireshark, Ghidra, CyberChef, ExifTool. Бэкенд — Axum, Serde, utoipa. База данных — PostgreSQL, SQLx. Интерфейс — React, TanStack Query. Утилиты — Cargo, rustfmt, rustup, Git, SQLx CLI.">
   </picture>
 </p>
 
