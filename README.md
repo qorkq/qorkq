@@ -6,10 +6,6 @@
 </p>
 
 <p align="center">
-  Пишу API на <b>Rust</b>. Генерирую схемы <b>OpenAPI</b> из кода и проверяю SQL‑запросы при компиляции.
-</p>
-
-<p align="center">
   <picture>
     <source media="(max-width: 575px), (min-width: 768px) and (max-width: 865px)" srcset="./assets/stack-mobile.svg">
     <source media="(max-width: 1120px)" srcset="./assets/stack-medium.svg">
